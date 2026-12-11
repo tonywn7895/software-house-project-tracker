@@ -4,8 +4,8 @@ A Kanban-style project and task tracker for software teams, built with **TypeScr
 
 Initially started with Express.js (kept in `old-backend/` for comparison) and rewritten using Bun + Elysia.
 
-- **Live Demo:** _[Add Cloudflare Pages URL after deploy]_
-- **API Docs (Swagger):** _[Add Render `/swagger` URL after deploy]_
+- **Live Demo:** https://software-house-project-tracker.intern7895.workers.dev/
+- **API Docs (Swagger):** https://project-tracker-api-jw6s.onrender.com/swagger
 - **Demo Account:** Click **Demo Login** on the login page to try the board right away.
 
 ## Features
@@ -21,7 +21,7 @@ Initially started with Express.js (kept in `old-backend/` for comparison) and re
 
 - **Backend:** TypeScript, Bun, Elysia, Prisma ORM, PostgreSQL (Neon)
 - **Frontend:** React, TypeScript, Tailwind CSS
-- **Deploy:** Render (Docker), Cloudflare Pages
+- **Deploy:** Render (Docker), Cloudflare Workers
 
 ## Folders
 
